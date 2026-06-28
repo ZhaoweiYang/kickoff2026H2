@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="2026 下半年规划 · 吃透 AI 红利 · 打造 AI Native 组织 · 高速多品开发" />
+  <title>2026 下半年规划 · AI Native</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Animated high-tech background -->
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="scanline" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">◆</span><span class="brand-text">2026&nbsp;H2&nbsp;·&nbsp;KICKOFF</span></div>
+    <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+  </header>
+
+  <!-- Deck -->
+  <main class="deck" id="deck">
+
+    <!-- 1 · Cover -->
+    <section class="slide slide-cover is-cover" data-title="封面">
+      <div class="slide-inner center">
+        <div class="eyebrow reveal" style="--d:0">AI&nbsp;NATIVE&nbsp;·&nbsp;全员动员</div>
+        <h1 class="cover-title reveal" style="--d:1">2026 <span class="accent glow">下半年</span>规划</h1>
+        <div class="cover-rule reveal" style="--d:2"></div>
+        <p class="cover-sub reveal" style="--d:3">吃透 AI 红利&nbsp;&nbsp;|&nbsp;&nbsp;打造 AI Native 组织&nbsp;&nbsp;|&nbsp;&nbsp;高速多品开发</p>
+        <div class="cover-meta reveal" style="--d:4"><span>STRATEGY&nbsp;BRIEFING</span><span class="sep">/</span><span>2026.H2</span></div>
+      </div>
+    </section>
+
+    <!-- 2 · The question -->
+    <section class="slide" data-title="灵魂拷问">
+      <div class="slide-inner">
+        <div class="eyebrow reveal" style="--d:0"><span class="num">01</span> 灵魂拷问</div>
+        <h2 class="slide-title reveal" style="--d:1">必须回答的一个问题</h2>
+        <blockquote class="big-quote reveal" style="--d:2">
+          “我个人和公司，<br />正在吃 <span class="accent glow">AI 的红利</span> 吗？”
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 3 · What is a dividend -->
+    <section class="slide" data-title="历史的红利">
+      <div class="slide-inner">
+        <div class="eyebrow reveal" style="--d:0"><span class="num">02</span> 历史的红利</div>
+        <h2 class="slide-title reveal" style="--d:1">什么是红利？<span class="muted">看看过去</span></h2>
+        <div class="cards cards-4">
+          <div class="card reveal" style="--d:2"><div class="card-idx">01</div><div class="card-title">移动互联网红利</div></div>
+          <div class="card reveal" style="--d:3"><div class="card-idx">02</div><div class="card-title">摩尔定律红利</div></div>
+          <div class="card reveal" style="--d:4"><div class="card-idx">03</div><div class="card-title">带宽红利</div></div>
+          <div class="card card-next reveal" style="--d:5"><div class="card-idx">04</div><div class="card-title">AI 红利</div><div class="card-tag">就是现在</div></div>
+        </div>
+        <p class="footnote reveal" style="--d:6">每一次红利，都会重新分配一次财富 —— 这次，<b class="accent">轮到 AI</b>。</p>
+      </div>
+    </section>
+
+    <!-- 4 · SaaS changes -->
+    <section class="slide" data-title="行业变化">
+      <div class="slide-inner">
+        <div class="eyebrow reveal" style="--d:0"><span class="num">03</span> 趋势</div>
+        <h2 class="slide-title reveal" style="--d:1">SaaS 行业正在发生的变化</h2>
+        <ul class="feature-list">
+          <li class="reveal" style="--d:2"><span class="li-mark">›</span><span>更强的 <b>AI 能力</b></span></li>
+          <li class="reveal" style="--d:3"><span class="li-mark">›</span><span>更短的 <b>产品研发周期</b></span></li>
+          <li class="reveal" style="--d:4"><span class="li-mark">›</span><span>高研发壁垒产品的 <b>试错成本变低</b></span></li>
+          <li class="reveal" style="--d:5"><span class="li-mark">›</span><span><b>多品并行、高速测品</b> 变得可行</span></li>
+          <li class="reveal" style="--d:6"><span class="li-mark">›</span><span><b>营销和增长</b> 变得更加重要</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5 · Two priorities -->
+    <section class="slide" data-title="两个重点">
+      <div class="slide-inner">
+        <div class="eyebrow reveal" style="--d:0"><span class="num">04</span> 战略重点</div>
+        <h2 class="slide-title reveal" style="--d:1">下半年的两个重点</h2>
+        <div class="pillars">
+          <div class="pillar reveal" style="--d:2">
+            <div class="pillar-no">01</div>
+            <h3>倒逼打造 <span class="accent">AI Native</span> 的团队</h3>
+            <p>让 AI 成为组织的默认工作方式</p>
+          </div>
+          <div class="pillar reveal" style="--d:3">
+            <div class="pillar-no">02</div>
+            <h3>高速多品开发的 <span class="accent2">商业模式</span></h3>
+            <p>以 AI 的速度开品、卖品</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · AI Native principle -->
+    <section class="slide" data-title="AI Native 原则">
+      <div class="slide-inner">
+        <div class="eyebrow reveal" style="--d:0"><span class="num">05</span> 重点一 · 60 / 40 原则</div>
+        <h2 class="slide-title reveal" style="--d:1">如何打造 AI Native 的组织</h2>
+
+        <div class="ratio reveal" style="--d:2">
+          <div class="ratio-labels">
+            <span class="ratio-tag tag-ai">AI · 先做 <b>60</b></span>
+            <span class="ratio-tag tag-human">人 · 后做 <b>40</b></span>
+          </div>
+          <div class="ratio-bar">
+            <div class="ratio-ai"><span>60</span></div>
+            <div class="ratio-human"><span>40</span></div>
+          </div>
+          <div class="ratio-axis"><span>AI 起跑，把底子打到 60 分</span><span>人来冲刺最后的 40 分</span></div>
+        </div>
+
+        <div class="vs">
+          <div class="vs-card vs-good reveal" style="--d:3">
+            <div class="vs-icon">✓</div>
+            <div class="vs-body">
+              <div class="vs-label">正确姿势</div>
+              <div class="vs-text">AI 先做 <b>60 分</b>，人做后 <b>40 分</b></div>
+            </div>
+          </div>
+          <div class="vs-card vs-bad reveal" style="--d:4">
+            <div class="vs-icon">✕</div>
+            <div class="vs-body">
+              <div class="vs-label">错误姿势</div>
+              <div class="vs-text">人先做 60 分，AI 做后 40 分</div>
+            </div>
+          </div>
+        </div>
+        <p class="footnote reveal" style="--d:5">顺序决定一切 —— 让 <b class="accent">AI 起跑</b>，人来冲刺。</p>
+      </div>
+    </section>
+
+    <!-- 7 · Efficiency amplifier -->
+    <section class="slide" data-title="效率放大器">
+      <div class="slide-inner">
+        <div class="eyebrow reveal" style="--d:0"><span class="num">05</span> 重点一 · 效率放大</div>
+        <h2 class="slide-title reveal" style="--d:1">AI 成为每个人的 <span class="accent glow">效率放大器</span></h2>
+        <div class="stats">
+          <div class="stat stat-ai reveal" style="--d:2">
+            <div class="stat-label">// ai_capacity</div>
+            <div class="stat-nums"><span class="from">60</span><span class="ar up">↗</span><span class="to" data-count="90">90</span><span class="unit">分</span></div>
+            <div class="stat-delta up">▲ 承担更多基础工作</div>
+          </div>
+          <div class="stat-x reveal" style="--d:3"><span>效率<br />放大</span></div>
+          <div class="stat stat-human reveal" style="--d:4">
+            <div class="stat-label">// human_toil</div>
+            <div class="stat-nums"><span class="from">40</span><span class="ar down">↘</span><span class="to" data-count="10">10</span><span class="unit">分</span></div>
+            <div class="stat-delta down">▼ 聚焦最后的判断</div>
+          </div>
+        </div>
+        <p class="footnote reveal" style="--d:5">把人从 60 分的体力活里解放出来，<b class="accent">并行做更多的事</b>。</p>
+      </div>
+    </section>
+
+    <!-- 8 · Business model / flow -->
+    <section class="slide" data-title="高速多品">
+      <div class="slide-inner">
+        <div class="eyebrow reveal" style="--d:0"><span class="num">06</span> 重点二 · 商业模式</div>
+        <h2 class="slide-title reveal" style="--d:1">高速多品开发的商业模式</h2>
+        <div class="model-principles reveal" style="--d:2">
+          <span class="chip"><span class="chip-dot"></span>AI Native 方式 · 高速开品</span>
+          <span class="chip"><span class="chip-dot"></span>市场 / 销售 / 客成 · 杠杆卖品</span>
+        </div>
+        <div class="flow">
+          <div class="flow-col flow-products reveal" style="--d:3">
+            <div class="flow-head">N 个产品</div>
+            <div class="prod-grid">
+              <span class="prod">ROIBest</span>
+              <span class="prod">DeepClick</span>
+              <span class="prod">合1浏览器</span>
+              <span class="prod">广告加评</span>
+              <span class="prod">DC 变现</span>
+              <span class="prod">人脉快闪</span>
+              <span class="prod">掌上 AD</span>
+              <span class="prod more">……</span>
+            </div>
+          </div>
+          <div class="flow-mult reveal" style="--d:4">
+            <div class="mult">×3</div>
+            <div class="mult-cap">渠道杠杆</div>
+            <div class="flow-arrow">→</div>
+          </div>
+          <div class="flow-col flow-channels reveal" style="--d:5">
+            <div class="flow-head">高效推广</div>
+            <div class="channel"><span class="ch-name">市场</span></div>
+            <div class="channel"><span class="ch-name">销售</span></div>
+            <div class="channel"><span class="ch-name">客成</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 · Goals -->
+    <section class="slide" data-title="目标">
+      <div class="slide-inner">
+        <div class="eyebrow reveal" style="--d:0"><span class="num">07</span> 目标</div>
+        <h2 class="slide-title reveal" style="--d:1">2026 下半年，我们要做到</h2>
+        <div class="goals">
+          <div class="goal reveal" style="--d:2">
+            <div class="goal-label">个人</div>
+            <p>AI 帮我完成 <span class="accent big">90%</span> 的事，<br />我可以 <b>多做 9 件事</b>。</p>
+          </div>
+          <div class="goal reveal" style="--d:3">
+            <div class="goal-label">公司</div>
+            <p>AI <b>高速开品</b>，<br />3 个部门借助 AI <b class="accent2">卖更多产品</b>。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 · Closing -->
+    <section class="slide slide-cover is-cover" data-title="开始">
+      <div class="slide-inner center">
+        <div class="eyebrow reveal" style="--d:0">2026 · H2</div>
+        <h1 class="cover-title reveal" style="--d:1">AI 红利，<span class="accent glow">现在就吃</span></h1>
+        <div class="cover-rule reveal" style="--d:2"></div>
+        <p class="cover-sub reveal" style="--d:3">让 AI 成为每个人的效率放大器&nbsp;&nbsp;·&nbsp;&nbsp;Let's&nbsp;Build</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Controls -->
+  <nav class="controls" aria-label="幻灯片导航">
+    <button class="nav-btn" id="prevBtn" aria-label="上一页">‹</button>
+    <div class="counter"><span id="curNum">01</span><span class="counter-sep">/</span><span id="totalNum">10</span></div>
+    <button class="nav-btn" id="nextBtn" aria-label="下一页">›</button>
+  </nav>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <button class="fs-btn" id="fsBtn" aria-label="全屏" title="全屏 (F)">⛶</button>
+  <div class="hint" id="hint">← → / 空格 翻页&nbsp;&nbsp;·&nbsp;&nbsp;F 全屏</div>
+
+  <script src="js/background.js"></script>
+  <script src="js/slides.js"></script>
+</body>
+</html>
